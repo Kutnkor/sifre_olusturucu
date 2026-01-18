@@ -1,14 +1,14 @@
 import random
 
-karakterler = "+-/*!&$#?=@abcdefghijklnopqrstuvwxyzABCDEFGHIJKLMNOPQRSTUVWXYZ1234567890"
+characters = "+-/*!&$#?=@abcdefghijklmnopqrstuvwxyzABCDEFGHIJKLMNOPQRSTUVWXYZ1234567890"
 
-uzunluk = int(input("İstediğiniz uzunluğu girin"))
+length = int(input("Enter the desired password length: "))
 
-parola = ""
+password = ""
 
-for i in range(uzunluk):
-    parola += random.choice(karakterler)
+for i in range(length):
+    password += random.choice(characters)
 
+print("Generated password:", password)
 
-print("Oluşturulan parolalar", parola)
  
